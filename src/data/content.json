@@ -1,0 +1,10 @@
+{
+  "en": {
+    "heroTitle": "I am a Frontend Developer...",
+    "heroText": "who likes to craft solid and scalable frontend products with great user experiences."
+  },
+  "tr": {
+    "heroTitle": "Frontend Geliştiricisiyim...",
+    "heroText": "Kullanıcı deneyimi güçlü ve ölçeklenebilir arayüzler geliştiririm."
+  }
+}
